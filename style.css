@@ -363,7 +363,7 @@ main section.view6 bottom > p {
   text-transform: uppercase;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 980px) {
   main section.view1 {
     flex-direction: row;
     padding: 1rem 4rem;
